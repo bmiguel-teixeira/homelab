@@ -2,7 +2,9 @@
 
 # base setup
 sudo apt update
+sudo apt install -y ca-certificates curl gnupg
 sudo apt install -y dnsmasq nftables
+sudo apt upgrade -y
 
 # dnsmasq configuration
 sudo systemctl disable --now systemd-resolved
