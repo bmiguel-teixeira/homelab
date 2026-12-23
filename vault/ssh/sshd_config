@@ -41,6 +41,8 @@ GatewayPorts no
 PermitTunnel no
 
 DisableForwarding yes
+X11Forwarding yes
+X11UseLocalhost yes
 
 PermitUserEnvironment no
 PermitUserRC no
