@@ -2,7 +2,7 @@
 
 # base setup
 sudo apt update
-sudo apt install -y ca-certificates curl gnupg
+sudo apt install -y ca-certificates curl gnupg xauth
 sudo apt install -y dnsmasq nftables
 sudo apt upgrade -y
 
