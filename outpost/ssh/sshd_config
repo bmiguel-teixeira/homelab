@@ -31,8 +31,6 @@ StrictModes yes
 
 AuthorizedKeysFile .ssh/authorized_keys
 
-AllowGroups ssh-users
-
 AllowTcpForwarding no
 AllowAgentForwarding no
 AllowStreamLocalForwarding no
@@ -40,7 +38,7 @@ AllowStreamLocalForwarding no
 GatewayPorts no
 PermitTunnel no
 
-DisableForwarding yes
+DisableForwarding no
 X11Forwarding yes
 X11UseLocalhost yes
 

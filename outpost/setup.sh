@@ -30,5 +30,4 @@ sudo nft list set inet filter allowed_ipv4
 # ssh config
 sudo cp ssh/sshd_config /etc/ssh/sshd_config
 sudo systemctl restart sshd
-# ssh-keygen -t ed25519
-
+# ssh-keygen -t ed25519 -a 100
