@@ -2,6 +2,12 @@
 
 set -euo pipefail
 
+# base scripts
+sudo cp scripts/electrum.sh /usr/local/bin/electrum
+sudo chmod +x /usr/local/bin/electrum
+sudo cp electrum/electrum-4.9.0-x86_64.AppImage /home/outpost/electrum.AppImage
+sudo chmod +x /home/outpost/electrum.AppImage
+
 # base setup
 sudo apt update
 sudo apt install -y ca-certificates ssh curl vim gnupg xauth dnsmasq nftables keepassxc
